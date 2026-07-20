@@ -1,4 +1,10 @@
-The Multiple Linear Regression model successfully predicts medical insurance charges, achieving an **R² score of 0.8000** and a **Mean Absolute Error (MAE) of 3,930.33**.
+The Multiple Linear Regression model successfully predicts medical insurance charges, achieving the following scores : 
+
+Mean Absolute Error (MAE): 3933.27
+Mean Squared Error (MSE): 31827950.23
+R² Score: 0.8000
+
+![Scatterplot of Actual vs Predicted Insurance Charges](output.png)
 
 Key findings reveal that **smoking status** is by far the single most influential factor driving insurance costs, followed by **age** and **Body Mass Index (BMI)**. In contrast, **gender** and **geographical region** demonstrate minimal impact on the final insurance charges.
 
